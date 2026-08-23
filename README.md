@@ -135,6 +135,7 @@
 - [exegesis](https://exegesis.io/) - A writing app for caputuring and sharing disorganized, non-linear, creative thinking.
 - [Apache TinkerPop](https://tinkerpop.apache.org/) - A graph computing framework for both graph databases (OLTP) and graph analytic systems (OLAP).
 - [Infinity Maps](https://infinitymaps.io/en/) - A knowledge management system to help you organize, structure and share your knowledge.
+- [TopicSplit](https://github.com/andrwspt/topicsplit) — Free offline semantic text grouper. Split long articles into clean topic segments by meaning. Perfect for atomizing notes in any KM workflow. 100% client-side, no server, no API key.
 - [Rekowl](https://rekowl.com/) - A personal knowledge management system to help you also get better at remembering.
 - [Kite](https://erkal.github.io/kite/) - A graph visualization and analysis tool.
 - [Outline](https://www.getoutline.com/) - A knowledge base for teams.
